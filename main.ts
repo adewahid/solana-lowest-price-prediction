@@ -12,9 +12,12 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // Today's low so far is $58.66; the daily lower Bollinger band sits at
 // $57.14 — the next concrete level once today's low gives way, and the
 // weekly lower band ($52.58) is too far for a 24-hour call to earn.
-// The call is bold (below today's low) but anchored to a real level.
+// The call is bold (below today's low) but anchored to a real level:
+// RSI ~29 says oversold, yet price still sits below every major moving
+// average, so the bounce is fading rather than reversing — the band
+// retest, not a recovery, is the likeliest 24-hour low.
 const ENTRY =
-  "$57.14 — SOL retests its lower Bollinger band as the oversold bounce fades.";
+  "$57.14 — SOL slips to its lower Bollinger band as the oversold bounce fades.";
 
 // Refuse to write an entry the sealed scorer would reject: it must be
 // 1-180 characters of real text, not only whitespace.
